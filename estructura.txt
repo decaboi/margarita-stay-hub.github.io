@@ -1,0 +1,15 @@
+margarita-stayhub-landing/
+├── index.html
+├── assets/
+│   ├── css/
+│   │   ├── bootstrap-custom.min.css
+│   │   └── styles.css
+│   ├── js/
+│   │   └── main.js
+│   └── img/
+│       ├── logo.png
+│       ├── hero-bg.jpg
+│       ├── property-1.jpg
+│       ├── property-2.jpg
+│       └── property-3.jpg
+└── README.md (opcional, para GitHub)
